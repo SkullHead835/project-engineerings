@@ -2,6 +2,17 @@
 
 A simple AI-powered code review assistant.
 
+<<<<<<< HEAD
+## Setup
+
+1. Run `npm install`.
+2. Copy `.env.example` to `.env`.
+3. Add your OpenRouter API key.
+4. Run `npm start`.
+5. POST to `http://localhost:3000/review` with `{ "code": "..." }`.
+
+The required branch is `token-fix`.
+=======
 ## The Problem
 
 This app works. But nobody has ever looked at how many tokens the system prompt costs — or whether every word in it is earning its place.
@@ -28,3 +39,4 @@ Submit: PR link + video drive link
 Go to openrouter.ai → sign up → copy your API key → paste into `.env`
 
 Free credits are available on signup. If credits run out, get a Gemini key from aistudio.google.com (free, no card required) and update the base URL in `src/callAI.js`.
+>>>>>>> origin/main
